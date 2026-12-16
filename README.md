@@ -2,6 +2,10 @@
 
 A full-stack **Real-Time Communication & Collaboration App (AlphaMeet)** built as **Task 4** for the **CodeAlpha Full Stack Development Virtual Internship**.
 
+## Live Demo
+🚀 **[Open AlphaMeet Live](https://codealpha-realtimecommunication.onrender.com)**  
+*(Hosted on Render Free Tier — the first load may take ~30–60 seconds to wake up.)*
+
 ## Features
 - **Authentication & Meeting Rooms:** Register/log in securely, create rooms with unique 6-character room codes, or join existing rooms from the lobby.
 - **WebRTC Video Calling & Screen Sharing:** Multi-peer video/audio calling with mic mute, camera toggle, and live screen sharing.
